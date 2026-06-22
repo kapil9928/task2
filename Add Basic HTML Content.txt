@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8
+    <meta name="viewport" content="width=device-width, initial-scale=.0">
+    <title>My Web Page</title>
+    <style>
+        body {
+           front-family:Arial, sans-serif;
+           line-height: 1.6;
+           padding: 20px;
+           max-width: 800px;
+           margin: auto; 
+       }
+    </head>
+    <body>
+         
+          <h1>Welcome to My Page</h1>
+
+         <!-- Two Paragraphs as requested -->
+         <p>This is the first paragraph. It serves as the introduction to the content, setting the stage for what is to follow.</p>
+
+        <p>This is the second paragraph.It provides additional details, context, or conclusion to round out your message.</p>
+
+   </body>
+   </html>
